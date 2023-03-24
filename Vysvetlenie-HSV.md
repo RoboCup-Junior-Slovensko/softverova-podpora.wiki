@@ -6,3 +6,5 @@ HSV model sa používa na popis farieb pomocou troch parametrov:
 2. Saturation (nasýtenie) - udáva množstvo sivej farby pridané do základnej farby. Vyššie hodnoty saturácie znamenajú, že farba je živšia a menej sivá.
 
 3. Value (jas) - udáva množstvo bielky pridané do farby. Vyššie hodnoty jasu znamenajú svetlejšie farby a nižšie hodnoty jasu znamenajú tmavšie farby.
+
+Tieto 3 hodnoty môžete testovať trackbarmi spustením skriptu trackbar.py
