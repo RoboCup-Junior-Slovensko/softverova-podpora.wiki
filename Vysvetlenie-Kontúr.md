@@ -1,1 +1,35 @@
-Pripravuje sa
+Logika za zisťovaním kontúr z obrazu je následovná : 
+Podobne ako pri získavaní konkrétnej farby z obrazu thresholdami, v cykle získavame aktuálny frame obrazu a pracujeme s ním : 
+cap = cv2.VideoCapture(0)
+while True:
+
+    f, img = cap.read() #v premennej img je načítaný aktuálny frame
+
+Nasledujú dôležité tri kroky úprav obrazu. Najprv sa farebný obrázok prevedie na obraz v odtieňoch šedi pomocou funkcie cv2.cvtColor() s parametrom cv2.COLOR_BGR2GRAY #cv2.cvtColor(img, cv2.COLOR_BGR2GRAY).
+
+Následne sa na tento obraz sa aplikuje jemné rozmazanie pomocou funkcie cv2.GaussianBlur() s veľkosťou masky (x,y) a hodnotou sigmaX = z. #čím vyššia hodnota sigmaX, tým je rozmazanie nášho transformovaného obrazu výraznejšie. GaussianBlur sa využíva ako sme už spomenuli na rozmazanie obrazu z dôvodu odstránenia mnohých nepotrebných detailov obrazu pre uľahčenie nasledujúcich úprav.
+
+Funkcia cv2.Canny sa aplikuje na obrázok s predspracovaním pomocou funkcie cv2.GaussianBlur. Následne funkcia aplikuje Canny edge detection algoritmus na takto upravený obraz. (viac info tu : https://en.wikipedia.org/wiki/Canny_edge_detector)
+
+potrebné 3 parametre cv2.Canny() sú : 
+* img: vstupný obrázok
+* threshold1: dolná hranica hodnotenia hrán
+* threshold2: horná hranica hodnotenia hrán
+
+Funkcia cv2.Canny vracia binárny obrázok, v ktorom sú biele pixely na miestach detegovaných hrán a čierne pixely inde. Tento výstupný obrázok sa následne používa na detekciu a zakresľovanie kontúr v pôvodnom obrázku.
+
+V ďalšom kroku sa použije funkcia cv2.findContours() na nájdenie kontúr v obraze. 
+Táto funkcia berie tri hlavné argumenty a to : 
+
+* image: binárny obrázok, v ktorom sa hľadajú kontúry (Canny verzia obrazu)
+* mode: režim hľadania kontúr. Môže byť cv2.RETR_EXTERNAL, cv2.RETR_LIST, cv2.RETR_CCOMP, alebo cv2.RETR_TREE.
+* method: metóda aproximácie kontúr. Môže byť cv2.CHAIN_APPROX_NONE, cv2.CHAIN_APPROX_SIMPLE, cv2.CHAIN_APPROX_TC89_L1, alebo cv2.CHAIN_APPROX_TC89_KCOS. (odporucam RETR_EXTERNAL a CHAIN_APPROX_NONE)
+Funkcia cv2.findContours() vracia list kontúr a hierarchiu, ktorá určuje vzťahy medzi kontúrami. Každá kontúra je reprezentovaná ako list bodov a každý bod je reprezentovaný ako dvojica súradníc.
+
+Po nájdení kontúr sa môžu ďalej použiť na rôzne účely, ako napríklad na zakreslenie hraničnej čiary objektu alebo na výpočet jeho vlastností, ako je plocha alebo obvod.
+
+Výpočet plochy je veľmi praktická vec. Funkcia cv2.contourArea() vracia hodnotu vypočítanej plochy kontúry v pixeloch. Nejakými podmienkami vieme za pomoci tejto funkcie docieliť, že náš program na rozoznávanie objektov sa ozaj bude venovať len tým, ktoré majú istú plochu a nie sú to len malé nedokonalosti spracovávania obrazu.
+
+Veľmi dôležitá funkcia knižnice openCV je funkcia cv2.approxPolyDP(). Funkcia slúži na aproximáciu polygonálnej krivky, ktorá je reprezentovaná ako séria bodov.
+
+Parametre funkcie cv2.approxPolyDP() sú vstupná krivka (zvyčajne kontúra), presnosť aproximácie a boolean hodnota, ktorá určuje, či výsledok aproximácie má byť uzatvorený polygon. (Pre lepšiu predstavu odporúčam si pozrie ukážku shape-detection/quadrilateral_recognition.py). Táto nová kontúra, ktorú funkcia vracia môže mať menej bodov ako tá pôvodná, pretože funkcia odstraňuje zbytočné body, pričom zachováva celkový tvar krivky. Keďže je výstup tejto funkcie pole bodov, vieme ju veľmi prakticky využiť na zistenie o aký n-uholník sa jedná.
