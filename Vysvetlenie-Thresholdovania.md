@@ -3,10 +3,10 @@ Rozpoznávanie farieb v OpenCV môže byť použité v mnohých aplikáciách, a
 Postup získania žiadanej farby je následovný : 
 1. Zadáme HSV hranice danej farby ktorú chceme rozoznávať (za využitia knižnice numpy) 
 
-<code>red_lower1 = np.array([0, 50, 50])
+```red_lower1 = np.array([0, 50, 50])
 red_upper1 = np.array([10, 255, 255])
 red_lower2 = np.array([170, 50, 50])
-red_upper2 = np.array([180, 255, 255])  <- príklad hraníc pre červenú farbu</code>
+red_upper2 = np.array([180, 255, 255])  <- príklad hraníc pre červenú farbu```
 
 2. V cykle získavame obraz, či už sa jedná o obraz z drona alebo kamery : 
 cap = cv2.VideoCapture(0)
