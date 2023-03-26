@@ -9,7 +9,7 @@ while True:
 
 Nasledujú dôležité tri kroky úprav obrazu. Najprv sa farebný obrázok prevedie na obraz v odtieňoch šedi pomocou funkcie cv2.cvtColor() s parametrom cv2.COLOR_BGR2GRAY #cv2.cvtColor(img, cv2.COLOR_BGR2GRAY).
 
-Následne sa na tento obraz sa aplikuje jemné rozmazanie pomocou funkcie cv2.GaussianBlur() s veľkosťou kernelu (x,y) a hodnotou sigmaX = z. #čím vacsia hodnota sigmaX a cim vacsie kernel zadefinujeme, tým je rozmazanie nášho transformovaného obrazu výraznejšie. GaussianBlur sa využíva ako sme už spomenuli na rozmazanie obrazu z dôvodu odstránenia mnohých nepotrebných detailov obrazu pre uľahčenie nasledujúcich úprav.
+Následne sa na tento obraz sa aplikuje jemné rozmazanie pomocou funkcie cv2.GaussianBlur() s veľkosťou kernelu (x,y) a hodnotou sigmaX = z. #čím vacsia hodnota sigmaX a cim vacsi kernel zadefinujeme, tým je rozmazanie nášho transformovaného obrazu výraznejšie. GaussianBlur sa využíva ako sme už spomenuli na rozmazanie obrazu z dôvodu odstránenia mnohých nepotrebných detailov obrazu pre uľahčenie nasledujúcich úprav.
 
 Funkcia cv2.Canny sa aplikuje na obrázok s predspracovaním pomocou funkcie cv2.GaussianBlur. Následne funkcia aplikuje Canny edge detection algoritmus na takto upravený obraz. (viac info tu : https://en.wikipedia.org/wiki/Canny_edge_detector)
 
