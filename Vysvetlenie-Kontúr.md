@@ -1,9 +1,11 @@
 Logika za zisťovaním kontúr z obrazu je následovná : 
 Podobne ako pri získavaní konkrétnej farby z obrazu thresholdami, v cykle získavame aktuálny frame obrazu a pracujeme s ním : 
+```
 cap = cv2.VideoCapture(0)
 while True:
 
     f, img = cap.read() #v premennej img je načítaný aktuálny frame
+```
 
 Nasledujú dôležité tri kroky úprav obrazu. Najprv sa farebný obrázok prevedie na obraz v odtieňoch šedi pomocou funkcie cv2.cvtColor() s parametrom cv2.COLOR_BGR2GRAY #cv2.cvtColor(img, cv2.COLOR_BGR2GRAY).
 
