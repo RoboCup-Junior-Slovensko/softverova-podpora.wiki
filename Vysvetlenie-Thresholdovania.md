@@ -6,7 +6,8 @@ Postup získania žiadanej farby je následovný :
 ```red_lower1 = np.array([0, 50, 50])
 red_upper1 = np.array([10, 255, 255])
 red_lower2 = np.array([170, 50, 50])
-red_upper2 = np.array([180, 255, 255])  <- príklad hraníc pre červenú farbu```
+red_upper2 = np.array([180, 255, 255])  <- príklad hraníc pre červenú farbu
+```
 
 2. V cykle získavame obraz, či už sa jedná o obraz z drona alebo kamery : 
 cap = cv2.VideoCapture(0)
