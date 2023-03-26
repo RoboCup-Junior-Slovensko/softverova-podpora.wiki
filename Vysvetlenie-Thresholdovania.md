@@ -11,9 +11,9 @@ red_upper2 = np.array([180, 255, 255])  <- príklad hraníc pre červenú farbu
 2. V cykle získavame obraz, či už sa jedná o obraz z drona alebo kamery : 
 cap = cv2.VideoCapture(0)
 
-while True:
+    while True:
 
-    f, img = cap.read() <- vv premennej img máme aktuálne načítaný jeden frame ktorý môžeme ďalej spracovávať.
+        f, img = cap.read() <- vv premennej img máme aktuálne načítaný jeden frame ktorý môžeme ďalej spracovávať.
 
 
 3. Využijeme konverziu farieb z RGB do HSV. Aby sme prekonvertovaný frame dostali, využijeme openCV funkciu cvtColor(). Táto funkcia má dva argumenty, prvý argument je frame ktorý chceme konvertovať, druhý je konkrétna forma konverzie ktorú požadujeme. Celý príklad konverzie : 
