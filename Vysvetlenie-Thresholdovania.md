@@ -21,8 +21,9 @@ while True:
 
 3. Využijeme konverziu farieb z RGB do HSV. Aby sme prekonvertovaný frame dostali, využijeme openCV funkciu cvtColor(). Táto funkcia má dva argumenty, prvý argument je frame ktorý chceme konvertovať, druhý je konkrétna forma konverzie ktorú požadujeme. Celý príklad konverzie : 
 
+```
 hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
-
+```
 
 4. Vytvoríme masku/masky pre farbu ktorú chceme vyhľadávať v obraze, využijeme funkciu openCV inRange(). Táto funkcia má tri argumenty. Prvý argument je konverzia (v našom prípade to čo sme načítali do premennej hsv), druhý a tretí argument sú spodné a horné ohraničenie farby (thresholdy). Keďže ale ako si možte všimnúť, červená farba pokrýva hue hodnoty 0-10 ale zároveň 170-180, takže nám treba vytvoriť dve masky ktoré spojíme do finálnej.
 
