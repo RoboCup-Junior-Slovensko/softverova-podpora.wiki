@@ -1,1 +1,4 @@
-Welcome to the softverova-podpora wiki!
+<p align="center"> Welcome to the softverova-podpora wiki!</p>
+<p align="Center">
+  <img width="1000" height="400" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/rbcp.jpg">
+</p>
