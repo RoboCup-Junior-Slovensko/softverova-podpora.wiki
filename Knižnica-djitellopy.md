@@ -1,5 +1,11 @@
 Knižnica djitellopy je v podstate rozšírením oficiálnej SDK pre dron Tello v jazyku Python a obsahuje funkcie na ovládanie drona, získanie stavu drona, získanie obrazu z kamery drona a ďalšie užitočné funkcie. V tejto časti si ukážeme najdôležitejšie funkcionality drona Tello pre úspešné naprogramovanie úlohy. 
 
+
+<p align="right"> Dron Tello</p>
+<p align="right">
+  <img width="460" height="280" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/tello.jpg">
+</p>
+
 Na začiatku musíme naimportovať knižnicu pre prácu s dronom Tello : 
 ```
 from djitellopy import tello
@@ -10,7 +16,7 @@ Následovne môžeme vytvoriť inštanciu Triedy pre drona :
 tello = tello.Tello()
 ```
 
-Potom sa pripojíme na drona pomocou tello.connect(), a sme pripravení na prácu s dronom. Ďalšie dôležité funkcie :
+Potom sa pripojíme na drona pomocou ```tello.connect()```, a sme pripravení na prácu s dronom. Ďalšie funkcie :
 
 ```takeoff()``` - vzlet drona Tello
 
@@ -34,7 +40,7 @@ Potom sa pripojíme na drona pomocou tello.connect(), a sme pripravení na prác
 
 ```get_height()``` - metóda, ktorá slúži na získanie informácií o výške dronu Tello
 
-Funkcia, ktorá bude najdôležitejšia pri pohybe drona je : 
+Ako ste si mohli všimnúť, predošle funkcie napevno zadávajú dronovi o akú vzialenosť sa má posúvať. Pohyb drona pri našom zadaní však silno odporúčam riešiť nasledovnou funkciou : 
 ```
 tello.send_rc_control(left_right_velocity, forward_backward_velocity, up_down_velocity, yaw_velocity)
 ```
@@ -43,18 +49,37 @@ tello.send_rc_control(left_right_velocity, forward_backward_velocity, up_down_ve
 
 Argumenty funkcie sú nasledovne : 
 
-```
-left_right_velocity``` reprezentuje rýchlosť otočenia doľava alebo doprava, 
-```
-forward_backward_velocity``` reprezentuje rýchlosť pohybu dopredu alebo dozadu, 
-```
-up_down_velocity``` reprezentuje rýchlosť pohybu nahor alebo nadol, 
-```
-yaw_velocity``` reprezentuje rýchlosť rotácie v smere hodinových ručičiek alebo proti smeru hodinových ručičiek.
+* left_right_velocity reprezentuje rýchlosť otočenia doľava alebo doprava, 
+* forward_backward_velocity reprezentuje rýchlosť pohybu dopredu alebo dozadu, 
+* up_down_velocity reprezentuje rýchlosť pohybu nahor alebo nadol, 
+* yaw_velocity  reprezentuje rýchlosť rotácie v smere hodinových ručičiek alebo proti smeru hodinových ručičiek.
 
 Každý parameter môže nadobúdať hodnotu v rozsahu od -100 po 100 (minusove hodnoty predstavujú smery dolava, dozadu a nadol, plusové opak).
 
 
 Jednoduchá ukážka, ktorú si môžete sami vyskúšať : 
+
+```
+from djitellopy import Tello
+import time
+
+# pripojenie sa na drona
+tello = Tello()
+tello.connect()
+
+# vzlietnutie
+tello.takeoff()
+
+# pohyb drona dopredu na 3 sekundy
+tello.send_rc_control(0, 50, 0, 0)
+time.sleep(3)
+
+# zastavenie drona
+tello.send_rc_control(0, 0, 0, 0)
+
+# pristátie
+tello.land()
+
+``` 
 
 
