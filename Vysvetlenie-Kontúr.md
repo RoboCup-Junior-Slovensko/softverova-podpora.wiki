@@ -7,7 +7,11 @@ while True:
     f, img = cap.read() #v premennej img je načítaný aktuálny frame
 ```
 
-Nasledujú dôležité tri kroky úprav obrazu. Najprv sa farebný obrázok prevedie na obraz v odtieňoch šedi pomocou funkcie cv2.cvtColor() s parametrom cv2.COLOR_BGR2GRAY #cv2.cvtColor(img, cv2.COLOR_BGR2GRAY).
+Nasledujú dôležité tri kroky úprav obrazu. Najprv sa farebný obrázok prevedie na obraz v odtieňoch šedi pomocou funkcie cv2.cvtColor() s parametrom cv2.COLOR_BGR2GRAY.
+```
+cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
+```
+
 <p align="center">Grayscaling obrázku </p>
 <p align="center">
   <img width="460" height="280" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/grayscale.png">
