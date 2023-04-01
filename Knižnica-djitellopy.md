@@ -3,7 +3,7 @@ Knižnica djitellopy je v podstate rozšírením oficiálnej SDK pre dron Tello 
 
 Dron Tello                 |  Držiak na zdrkadielko pre umožnenie skenovania zeme
 :-------------------------:|:-------------------------:
-<img width="720" height="480" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/tello.jpg">  |  <img width="720" height="480" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/mirror_clip.jpg">
+<img width="720" height="360" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/tello.jpg">  |  <img width="720" height="360" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/mirror_clip.jpg">
 
 Na začiatku musíme naimportovať knižnicu pre prácu s dronom Tello : 
 ```
