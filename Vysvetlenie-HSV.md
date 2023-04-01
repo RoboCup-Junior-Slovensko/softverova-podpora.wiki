@@ -1,5 +1,8 @@
 HSV model sa v počítačovom videní používa ako spôsob popisu farieb, ktorý je intuitívnejší pre používateľa ako RGB model, umožňuje rýchlejšie vyhľadávanie farieb v obrazoch a ich segmentovanie.
 HSV model sa používa na popis farieb pomocou troch parametrov:
+<p align="center">
+  <img width="460" height="400" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/HSV2.png">
+</p>
 
 1. Hue (farebný odtieň) - udáva základnú farbu, ktorú vidíme (napríklad červená, zelená, modrá, žltá atď.).
 
