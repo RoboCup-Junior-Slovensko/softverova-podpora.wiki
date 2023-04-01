@@ -1,4 +1,4 @@
-Rozpoznávanie farieb v OpenCV môže byť použité v mnohých aplikáciách, ako napríklad v robotike, autonómnych vozidlách, alebo v medicínskych aplikáciách. OpenCV ponúka množstvo funkcií, ktoré umožňujú efektívne spracovanie obrazu a rozpoznávanie farieb, čo robí túto knižnicu významným nástrojom pre počítačové videnie. Pre konverziu farieb medzi rôznymi modelmi farieb sa používajú funkcie, ako napríklad cvtColor, ktorá umožňuje konvertovať obrazy z jedného farebného priestoru do iného. (odporúčam pozrieť script color_threshold.py)
+Rozpoznávanie farieb v OpenCV môže byť použité v mnohých aplikáciách, ako napríklad v robotike, autonómnych vozidlách, alebo v medicínskych aplikáciách. OpenCV ponúka množstvo funkcií, ktoré umožňujú efektívne spracovanie obrazu a rozpoznávanie farieb, čo robí túto knižnicu významným nástrojom pre počítačové videnie. Pre konverziu farieb medzi rôznymi modelmi farieb sa používajú funkcie, ako napríklad cvtColor, ktorá umožňuje konvertovať obrazy z jedného farebného priestoru do iného. 
 
 Postup získania žiadanej farby je následovný : 
 1. Zadáme HSV hranice danej farby ktorú chceme rozoznávať (za využitia knižnice numpy) 
@@ -27,7 +27,10 @@ hsv = cv2.cvtColor(img, cv2.COLOR_BGR2HSV)
 
 4. Vytvoríme masku/masky pre farbu ktorú chceme vyhľadávať v obraze, využijeme funkciu openCV inRange(). Táto funkcia má tri argumenty. Prvý argument je konverzia (v našom prípade to čo sme načítali do premennej hsv), druhý a tretí argument sú spodné a horné ohraničenie farby (thresholdy). Keďže ale ako si možte všimnúť, červená farba pokrýva hue hodnoty 0-10 ale zároveň 170-180, takže nám treba vytvoriť dve masky ktoré spojíme do finálnej.
 
-
+<p align="center">Thresholdovanie obrázku pre červenú farbu</p>
+<p align="center">
+  <img width="650" height="280" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/red_mask.png">
+</p>
 
 5. Dilatácia a erózia : 
 Funkcia cv2.dilate() vykonáva dilatáciu obrazu. Dilatácia spočíva v tom, že každý pixel obrazu je nahradený maximálnou hodnotou z jeho susedov. Tento proces sa opakuje pre každý pixel v obraze. Dilatácia zväčšuje objekty v obraze a zvyšuje ich plochu.
@@ -35,6 +38,12 @@ Funkcia cv2.dilate() vykonáva dilatáciu obrazu. Dilatácia spočíva v tom, ž
 Funkcia cv2.erode() na druhej strane vykonáva eroziu obrazu. Erozia spočíva v tom, že každý pixel obrazu je nahradený minimálnou hodnotou z jeho susedov. Tento proces sa opakuje pre každý pixel v obraze. Erozia zmenšuje objekty v obraze a znižuje ich plochu.
 
 Obidve funkcie, cv2.dilate() aj cv2.erode(), sú základom pre mnohé ďalšie morfologické operácie, ktoré sa používajú v počítačovom videní. Napríklad, kombinácia dilatácie a erozie, nazývaná otvorenie a zatvorenie, môže byť použitá na odstránenie šumu z obrázka, oddelenie objektov a zvýraznenie hraníc. Prvý argument ovoch funkcií je maska, druhý je kernel (malá matematická matica alebo okno, ktorá sa používa na spracovanie obrazu, v našom prípade ale zadáme None), tretí argument je dobrovolný, zadáva počet iterácií dilatácie alebo erózie (príklad využitia je v kóde [color-detection/color_threshold.py]https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/drone-robocup2023/color-recognition/color_threshold.py).
+
+<p align="center">Erózia a dilatácia</p>
+<p align="center">
+  <img width="650" height="280" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/erode_dilate.jpg">
+</p>
+
 
 
 6. Funkcia cv2.bitwise_and() aplikuje binárnu logickú operáciu "AND" na každý pixel frameu podľa našej masky.
