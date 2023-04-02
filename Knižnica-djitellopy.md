@@ -53,7 +53,7 @@ Argumenty funkcie sú nasledovne :
 * up_down_velocity reprezentuje rýchlosť pohybu nahor alebo nadol, 
 * yaw_velocity  reprezentuje rýchlosť rotácie v smere hodinových ručičiek alebo proti smeru hodinových ručičiek.
 
-Každý parameter môže nadobúdať hodnotu v rozsahu od -100 po 100 (minusove hodnoty predstavujú smery dolava, dozadu a nadol, plusové opak).
+Každý parameter môže nadobúdať hodnotu v rozsahu od -100 po 100 (minusove hodnoty predstavujú smery dolava, dozadu a nadol, plusové opak). Táto funkcia sa dá použiť v kombinácii s volaním funkcie knižnice time - sleep(počet_sekund).
 
 
 Jednoduchá ukážka, ktorú si môžete sami vyskúšať : 
@@ -69,7 +69,7 @@ tello.connect()
 # vzlietnutie
 tello.takeoff()
 
-# pohyb drona dopredu na 3 sekundy
+# pohyb drona spolu s volaním funkcie sleep(3), sposobí, že dron poletí vpred po dobu 3 sekúnd
 tello.send_rc_control(0, 50, 0, 0)
 time.sleep(3)
 
