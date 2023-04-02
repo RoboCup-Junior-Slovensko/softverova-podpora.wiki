@@ -65,4 +65,6 @@ aktívny vtedy a len vtedy, keď je nenulových pixelov isté % daného segmentu
 ```
 
 
-Keď už budete mať získané hodnoty pohybu vľavo a vpravo aj rotácie, ostáva to už len nejakým spôsobom pekne spojiť. Majte taktiež na mysli, že je dôležité to s rýchlosťou letu drona neprehnať. Ak je uhol zákruty väčší, bude asi vhodné pohyb drona vpred zmierniť a taktiež hodnotu rotácie drona zvýšiť, hranie sa a nájdenie správnych hodnôt už však nechávam na Vás. Good luck :).
+Keď už budete mať získané hodnoty pohybu vľavo a vpravo aj rotácie, ostáva to už len nejakým spôsobom pekne spojiť. Majte taktiež na mysli, že je dôležité to s rýchlosťou letu drona neprehnať. Ak je uhol zákruty väčší, bude asi vhodné pohyb drona vpred zmierniť a taktiež hodnotu rotácie drona zvýšiť, hranie sa a nájdenie správnych hodnôt už však nechávam na Vás.
+
+Good luck :).
