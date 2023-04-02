@@ -57,7 +57,11 @@ segmenty = np.hsplit(aktualny_frame, počet_segmentov)
 pixels_of_one_sensor = (šírka_frameu // počet_segmentov) * výška_frameu
 
 for s in segmenty:
-tu sa treba zamyslieť, aký by bol vhodný spôsob na zistenie, ktoré zo senzorov sú "aktivované", teda v ktorej/ktorých častiach obrazu sa čiara nachádza. Pomôcka : na zistenie aktívnych pixelov vo frame sa celkom hodí funkcia knižnice OpenCV cv2.countNonZero(chceny_frame) - funkcia vracia int. S touto informáciou je potom už aktivácia senzorov jednoduchá. Už len treba doladiť, aby bol senzor aktívny vtedy a len vtedy, keď je nenulových pixelov isté % daného segmentu.
+tu sa treba zamyslieť, aký by bol vhodný spôsob na zistenie, ktoré zo senzorov sú "aktivované",
+teda v ktorej/ktorých častiach obrazu sa čiara nachádza. Pomôcka : na zistenie aktívnych pixelov
+vo frame sa celkom hodí funkcia knižnice OpenCV cv2.countNonZero(chceny_frame) - funkcia vracia int.
+S touto informáciou je potom už aktivácia senzorov jednoduchá. Už len treba doladiť, aby bol senzor
+aktívny vtedy a len vtedy, keď je nenulových pixelov isté % daného segmentu.
 ```
 
 
