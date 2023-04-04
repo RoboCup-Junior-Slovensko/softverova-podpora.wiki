@@ -4,6 +4,8 @@ Knižnica djitellopy je v podstate rozšírením oficiálnej SDK pre dron Tello 
 Dron Tello                 |  Držiak na zdrkadielko pre umožnenie skenovania zeme 
 :-------------------------:|:-------------------------:
 <img width="720" height="360" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/tello.jpg">  |  <img width="720" height="360" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/mirror_clip.jpg">
+
+
 Pre úspešné splnenie úlohy budete potrebovať aj držiak na zrkadlo, ktorý si môžete vytlačiť na 3d tlačiarni. [Link na návrh](https://www.thingiverse.com/thing:4488454)
 
 Na začiatku musíme naimportovať knižnicu pre prácu s dronom Tello : 
