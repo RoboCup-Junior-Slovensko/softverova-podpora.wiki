@@ -1,9 +1,10 @@
 Knižnica djitellopy je v podstate rozšírením oficiálnej SDK pre dron Tello v jazyku Python a obsahuje funkcie na ovládanie drona, získanie stavu drona, získanie obrazu z kamery drona a ďalšie užitočné funkcie. V tejto časti si ukážeme najdôležitejšie funkcionality drona Tello pre úspešné naprogramovanie úlohy. 
 
 
-Dron Tello                 |  Držiak na zdrkadielko pre umožnenie skenovania zeme
+Dron Tello                 |  Držiak na zdrkadielko pre umožnenie skenovania zeme 
 :-------------------------:|:-------------------------:
 <img width="720" height="360" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/tello.jpg">  |  <img width="720" height="360" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/mirror_clip.jpg">
+Pre úspešné splnenie úlohy budete potrebovať aj držiak na zrkadlo, ktorý si môžete vytlačiť na 3d tlačiarni. [Link na návrh](https://www.thingiverse.com/thing:4488454)
 
 Na začiatku musíme naimportovať knižnicu pre prácu s dronom Tello : 
 ```
