@@ -7,5 +7,5 @@ Návody, vysvetlenia a zaujímavosti pre kategóriu Robocup junior Slovensko - z
 
 Využívané technológie : 
 * programovancí jazyk Python 3.8.10 - [môžete stiahnuť tu](https://www.python.org/downloads/)
-* knižnica opencv-python 4.5.5.62 - tutorial ako na stiahnutie dolu na [tejto stránke](https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/wiki/2.-Kni%C5%BEnica-OpenCV)
+* knižnica OpenCV - tutorial ako na stiahnutie dolu na [tejto stránke](https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/wiki/2.-Kni%C5%BEnica-OpenCV)
 * knižnica djitellopy - tutorial ako na stiahnutie dolu na [tejto stránke](https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/wiki/1.-Kni%C5%BEnica-djitellopy)
