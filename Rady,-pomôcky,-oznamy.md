@@ -1,0 +1,3 @@
+- ###  Pri spracovávaní nie je potrebné volať vyhodnocovanie frameu rýchlosťou cyklu, keďže dron poskytuje zábery s rýchlosťou 30FPS. Preto môžete využiť šikovnú funkciu z [utils.py](https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/drone-robocup2023/drone-library-v1/utils.py) : ```compare_two_frames(first, second)```, ktorá vráti True ak sú frames rozličné. Vykonávať vyhodnocovanie a ďalšie zložité výpočty nám teda stačí robiť len v tomto prípade.
+
+- ### Využitie kostry nie je povinnou podmienkou pre splnenie zadania, je to tu pre Vás, pre možné využitie ak sa Vám niečo odtial hodí.
