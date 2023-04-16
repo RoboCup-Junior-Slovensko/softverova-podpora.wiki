@@ -38,5 +38,14 @@ SÚBOR S TRIEDAMI KTORÉ MAJÚ VŠETKY SPOLOČNÚ FUNKCIU vykonaj(). NIEKTORÉ U
 - Metóda ```clear_recog_shapes(self)``` vynuluje aktuálne počítadla v slovníku. 
 - Doprogramovanie metódy ```evaluate_frame(self, frame)``` je už na Vás. Popis čo by asi metóda mohla robiť nájdete v kóde.
 
+# [skript na odhalenie potrebných HSV hodnôt](https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/drone-robocup2023/drone-library-v1/hsv_trackbar_tello_realtime.py)
+- po spustení skriptu sa Vám zobrazia dve dialogové okná. Jedno obsahuje trackbary na úpravy hodnôt HSV, druhé aktuálny obraz ktorý sa v cykle dostáva z drona Tello
+
+# [main.py](https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/drone-robocup2023/drone-library-v1/main.py)
+- Python súbor, ktorý budete spúšťať
+
+# [utils.py](https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/drone-robocup2023/drone-library-v1/utils.py)
+- Súbor so šikovnými pomocnými funkciami, ktoré sa Vám pri programovaní budú určite hodiť.
+
 
 
