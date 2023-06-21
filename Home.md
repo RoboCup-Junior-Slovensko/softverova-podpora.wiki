@@ -1,4 +1,4 @@
-<h1 align="center">Welcome to the softverova-podpora wiki!</h1>
+<h1 align="center">Softvérová podpora RCJ SK pre dron Tello</h1>
 <p align="Center">
   <img width="1000" height="400" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/rbcp.jpg">
 </p>
