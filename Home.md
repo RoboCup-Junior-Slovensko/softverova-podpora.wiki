@@ -3,7 +3,7 @@
   <img width="1000" height="400" src="https://github.com/RoboCup-Junior-Slovensko/softverova-podpora/blob/master/wiki_assets/rbcp.jpg">
 </p>
 
-Návody, vysvetlenia a zaujímavosti pre kategóriu Robocup junior Slovensko - záchranársky dron pre ročník 2023.
+Návody, vysvetlenia a zaujímavosti pre kategóriu Robocup junior Slovensko - záchranársky dron pre ročník 2023/2024.
 
 Využívané technológie : 
 * programovancí jazyk Python verzia 3.8.10 - [môžete stiahnuť tu](https://www.python.org/downloads/)
